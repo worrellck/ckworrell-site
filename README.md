@@ -49,7 +49,7 @@ Indexing usually takes a few days to a couple of weeks.
 
 ## What's in the folder
 
-- `index.html`, `about/`, `sprinklr/`, `project/`: one real page per URL, each with its own title, description, link-preview tags and canonical URL.
+- `index.html`, `about/`, `sprinklr/`, `integrate/`, `project/`: one real page per URL, each with its own title, description, link-preview tags and canonical URL.
 - `assets/`: images, `site.css`, `site.js`, the favicon and `og-image.png` (the preview image shown when the link is shared).
 - `sitemap.xml` and `robots.txt`: tell search engines the site can be indexed and list its pages.
 - `CNAME`: tells GitHub which domain the site uses.

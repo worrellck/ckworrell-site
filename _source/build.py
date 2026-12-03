@@ -11,7 +11,7 @@ def main_of(k):
     a = s.index('id="view-%s"' % k)
     a = s.rindex('<main', 0, a)
     return s[a:s.index('</main>', a)+len('</main>')]
-mains = {k: main_of(k) for k in ('home', 'about', 'sprinklr', 'project')}
+mains = {k: main_of(k) for k in ('home', 'about', 'sprinklr', 'integrate', 'project')}
 footer = s[s.index('<template id="footer-tpl">')+len('<template id="footer-tpl">'):s.index('</template>')]
 
 os.makedirs(OUT+'/assets', exist_ok=True)
@@ -60,7 +60,7 @@ js = r'''(function(){
 open(OUT+'/assets/site.js', 'w').write(js)
 
 def fix_links(h):
-    for a, b in [('#home', '/'), ('#about', '/about/'), ('#project', '/project/'), ('#sprinklr', '/sprinklr/'), ('#work', '/#work')]:
+    for a, b in [('#home', '/'), ('#about', '/about/'), ('#project', '/project/'), ('#sprinklr', '/sprinklr/'), ('#integrate', '/integrate/'), ('#work', '/#work')]:
         h = h.replace('href="%s"' % a, 'href="%s"' % b).replace(' data-href="%s"' % a, '')
     return h.replace('src="assets/', 'src="/assets/')
 
@@ -79,6 +79,8 @@ pages = {
               'About C.K. Worrell: product design leader experienced across large tech companies, agencies and venture-backed start-ups. What I do, my tools, and a few things about me.'),
     'sprinklr': ('/sprinklr/', 'Next Generation Command Center | Sprinklr Case Study by C.K. Worrell',
                  'How C.K. Worrell and team reimagined the Sprinklr command center after the Postano acquisition, from paper prototypes to displays for brands like McDonald’s, Under Armour, Dell and DirecTV.'),
+    'integrate': ('/integrate/', 'From an RFP Idea to a Platform Strategy | Integrate Case Study by C.K. Worrell',
+                  'How C.K. Worrell led design on a 0→1 platform at Integrate that moved enterprise media buying out of email and Excel, from discovery reset to Release 1 in six months.'),
     'project': ('/project/', 'Phreesia Case Study (Under NDA) | C.K. Worrell',
                 'Reimagining after-hours patient engagement with AI at Phreesia. This case study by C.K. Worrell is under NDA; contact C.K. for a copy.'),
 }

@@ -3,7 +3,7 @@
 `artifact.html` is the single-page version of the site (the Claude artifact). It is the file to edit.
 
 `build.py` turns it into the published site at the repo root:
-- one page per URL: `/`, `/about/`, `/sprinklr/`, `/project/`, plus `404.html`
+- one page per URL: `/`, `/about/`, `/sprinklr/`, `/integrate/`, `/project/`, plus `404.html`
 - titles, descriptions, canonical URLs, link-preview tags and structured data
 - `assets/site.css`, `assets/site.js`, `sitemap.xml`, `robots.txt`, `CNAME`
 
