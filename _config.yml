@@ -1,0 +1,5 @@
+# GitHub Pages serves the HTML files as-is. Folders starting with "_" (like _source/) are not published.
+exclude:
+  - README.md
+include:
+  - robots.txt
